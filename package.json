@@ -1,0 +1,50 @@
+{
+  "name": "liji-zhijing",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:server": "tsx watch server/index.ts",
+    "dev:all": "concurrently \"npm run dev:server\" \"npm run dev\"",
+    "start": "NODE_ENV=production tsx server/index.ts",
+    "start:windows": "tsx server/start-production.ts",
+    "build": "tsc -b && vite build",
+    "test": "node --test tests/geometryEngine.test.mjs tests/presets.test.mjs tests/server.test.mjs tests/sceneDsl.test.mjs tests/customPolyhedron.test.mjs tests/visualPolish.test.mjs tests/exactMath.test.mjs tests/mathNotation.test.mjs tests/quickProblemImport.test.mjs tests/surfaceEngine.test.mjs tests/normalCheck.test.mjs tests/answerCheck.test.mjs",
+    "test:api": "node scripts/smoke-api.mjs",
+    "audit:summary": "node scripts/audit-summary.mjs",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@1adybug/harmonyos-sans": "^0.1.2",
+    "@fontsource/noto-serif-sc": "^5.3.1",
+    "@fontsource/source-serif-4": "^5.3.1",
+    "@fontsource/tinos": "^5.3.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "katex": "^0.19.1",
+    "lucide-react": "^1.74.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/katex": "^0.16.8",
+    "@types/node": "^24.19.2",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "concurrently": "^10.0.7",
+    "oxlint": "^1.90.0",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15",
+    "typescript": "~7.0.2",
+    "vite": "^8.3.6"
+  }
+}

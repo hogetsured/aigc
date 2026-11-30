@@ -1,0 +1,10 @@
+node_modules
+dist
+.git
+.env
+.env.*
+!.env.example
+artifacts
+server/aigc_audit_log.json
+server/aigc_audit_log.json.tmp
+*.log
